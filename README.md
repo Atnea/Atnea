@@ -1,5 +1,3 @@
-Absolutely, Ana! Here's a personalized version of your GitHub README that reflects your focus on Python, R, and SQL for finance and economics. I’ve kept the structure and flair of the original but tailored it to your expertise and style:
-
 👋 Hi there, I'm Ana!
 
 
